@@ -31,9 +31,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800&display=swap">
+<link rel="stylesheet" href="../home/c.css">
 <link rel="stylesheet" href="../home/home.css">
 <script src="../stats.js" defer></script>
-<script src="../home/home.js" defer></script>
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -166,82 +166,89 @@
 </div></header>
 
 <main id="top">
-<section class="one hero"><div class="wrap">
- <h1>המשימות שנופלות כשאתם עמוסים.</h1>
- <p class="sub">צוות AI על המחשב שלכם עושה אותן. אתם קובעים מה דורש אישור.</p>
- <div id="heroCta"><a class="btn" href="../book/">קביעת הדגמה</a></div>
+<section class="hero"><div class="wrap">
+ <div class="intro">
+  <h1>המשימות שנופלות כשאתם עמוסים.</h1>
+  <p class="sub">צוות AI על המחשב שלכם עושה אותן. אתם קובעים מה דורש אישור.</p>
+  <div id="heroCta"><a class="btn" href="../book/">קביעת הדגמה</a></div>
+  <ul class="chips" role="list">
+   <li><a href="#jobs">מעקב לידים</a></li>
+   <li><a href="#jobs">מענה לביקורות</a></li>
+   <li><a href="#jobs">הפוסטים של השבוע</a></li>
+   <li><a href="#jobs">תיקונים באתר</a></li>
+  </ul>
+ </div>
+ <figure class="phone"><div class="screen"><img src="../home/approve.webp" width="480" height="940" fetchpriority="high" alt="Shaliach באייפון: בעל העסק מבקש טיוטות תשובה, וכרטיס שואל אם לשלוח את כל ה-9 או לקרוא קודם."></div><figcaption><span class="demo-tag">הדגמה</span>נתונים בדויים.</figcaption></figure>
 </div></section>
 
-<section class="one"><div class="wrap">
- <h2>אתם מחליטים מה צריך „כן”.</h2>
- <figure class="tall"><div class="screen"><img src="../home/approve.webp" width="480" height="940" loading="lazy" alt="Shaliach באייפון: בעל העסק מבקש טיוטות תשובה, וכרטיס שואל אם לשלוח את כל ה-9 או לקרוא קודם."></div><figcaption><span class="demo-tag">הדגמה</span>נתונים בדויים.</figcaption></figure>
+<section class="jobs" id="jobs"><div class="wrap">
+ <h2>משימות שאפשר להעביר</h2>
+ <p class="note">דוגמאות. מה מתאים תלוי בכלים ובהרשאות שלכם, ובודקים את זה בשיחה.</p>
+ <ul class="cards" role="list">
+   <li><h3>לידים מחכים</h3><p>בקשו טיוטות מעקב לבדיקה שלכם.</p></li>
+   <li><h3>ביקורות בלי מענה</h3><p>תשובה בסגנון שלכם, שמחכה לאישור שלכם.</p></li>
+   <li><h3>הפוסטים נדחים</h3><p>פוסטים לשבוע שלם, לפי לוח זמנים.</p></li>
+   <li><h3>תיקונים באתר מתעכבים</h3><p>מבקשים את השינוי. הסוכן עובד בדפדפן ובטרמינל משלו.</p></li>
+ </ul>
 </div></section>
 
-<section class="one"><div class="wrap">
- <h2>כתבו מה אתם רוצים.</h2>
- <p class="sub">שולחים הודעה ל-<bdi>Atlas</bdi> מהאייפון, מהמק או מהדפדפן.</p>
- <figure class="wide"><div class="screen"><picture><source media="(max-width:860px)" srcset="../home/team-m.webp" width="616" height="445"><img src="../home/team.webp" width="1464" height="1028" loading="lazy" alt="אפליקציית Mac: בקשה להביא יותר לקוחות השבוע, ו-Atlas מתדרך את סוכני השיווק והאתר."></picture></div><figcaption><span class="demo-tag">הדגמה</span>בית קפה בדוי.</figcaption></figure>
+<section class="approvals"><div class="wrap">
+ <div>
+  <h2>אתם מחליטים מה צריך „כן”.</h2>
+  <p class="sub">פרסום, תשלום וצעדים מסוכנים אחרים מבקשים אישור קודם.</p>
+  <dl class="choices">
+   <div><dt><bdi>Allow once</bdi><span class="sep">: </span></dt><dd>רק הפעם.</dd></div>
+   <div><dt><bdi>Always allow</bdi><span class="sep">: </span></dt><dd>כלל קבוע.</dd></div>
+   <div><dt><bdi>Deny</bdi><span class="sep">: </span></dt><dd>לא קורה.</dd></div>
+  </dl>
+  <p class="note">האישורים הם שלב בטיחות, לא Sandbox.</p>
+ </div>
+ <figure class="phone"><div class="screen"><img src="../home/attention.webp" width="520" height="709" loading="lazy" alt="רשימת הממתינים באייפון: סוכן אחד צריך התחברות, אחר מבקש אישור לפרסם, עם הכפתורים Allow once, Always allow ו-Deny."></div><figcaption><span class="demo-tag">הדגמה</span>נתונים בדויים.</figcaption></figure>
 </div></section>
 
-<section class="one"><div class="wrap">
- <h2>צעדים מסוכנים מבקשים אישור קודם, עד שתגידו „תמיד”.</h2>
- <p class="sub"><bdi>Allow once</bdi>, <bdi>Always allow</bdi> או <bdi>Deny</bdi>.</p>
- <figure class="tall"><div class="screen"><img src="../home/attention.webp" width="520" height="709" loading="lazy" alt="רשימת הממתינים באייפון: סוכן אחד צריך התחברות, אחר מבקש אישור לפרסם, עם הכפתורים Allow once, Always allow ו-Deny."></div><figcaption><span class="demo-tag">הדגמה</span>נתונים בדויים.</figcaption></figure>
+<section class="team"><div class="wrap">
+ <div class="lead">
+  <h2>הודעה אחת. צוות שלם.</h2>
+  <p class="sub">כותבים ל-<bdi>Atlas</bdi>, ראש המטה שלכם. הוא מגייס ומתדרך את הסוכנים שהמשימה צריכה.</p>
+  <ul class="ticks" role="list">
+   <li>כותבים מהאייפון, מהמק או מהדפדפן.</li>
+   <li>הסוכנים מתכתבים ביניהם.</li>
+   <li>צופים בכל מסך, או לוקחים שליטה.</li>
+   <li>מתקנים פעם אחת, והצוות שומר את הלקח.</li>
+  </ul>
+ </div>
+ <figure><div class="screen"><picture><source media="(max-width:860px)" srcset="../home/team-m.webp" width="616" height="445"><img src="../home/team.webp" width="1464" height="1028" loading="lazy" alt="אפליקציית Mac: בקשה להביא יותר לקוחות השבוע, ו-Atlas מתדרך את סוכני השיווק והאתר."></picture></div><figcaption><span class="demo-tag">הדגמה</span>בית קפה בדוי.</figcaption></figure>
+ <figure><div class="screen"><picture><source media="(max-width:860px)" srcset="../home/lesson-m.webp" width="600" height="210"><img src="../home/lesson.webp" width="1464" height="968" loading="lazy" alt="אפליקציית Mac: סרטון Reel וקובץ PDF עם הפוסטים של השבוע מגיעים לצ&#x27;אט. בעל העסק עונה „לא לפרסם לפני 7 בבוקר”, וזה נשמר כלקח לצוות."></picture></div><figcaption><span class="demo-tag">הדגמה</span>בית קפה בדוי.</figcaption></figure>
+ <figure><div class="screen"><picture><source media="(max-width:860px)" srcset="../home/watch-m.webp" width="464" height="290"><img src="../home/watch.webp" width="1500" height="846" loading="lazy" alt="אפליקציית Mac שמציגה זה לצד זה את הדפדפן, הטרמינל והצ&#x27;אט של סוכן, עם כפתור Take over."></picture></div><figcaption><span class="demo-tag">הדגמה</span>פרויקט תוכנה בדוי.</figcaption></figure>
 </div></section>
 
-<section class="one"><div class="wrap">
- <h2>העבודה חוזרת אליכם.</h2>
- <p class="sub">קבצים וצילומי מסך, בשיחה אחת.</p>
- <figure class="wide"><div class="screen"><picture><source media="(max-width:860px)" srcset="../home/lesson-m.webp" width="600" height="210"><img src="../home/lesson.webp" width="1464" height="968" loading="lazy" alt="אפליקציית Mac: סרטון Reel וקובץ PDF עם הפוסטים של השבוע מגיעים לצ&#x27;אט. בעל העסק עונה „לא לפרסם לפני 7 בבוקר”, וזה נשמר כלקח לצוות."></picture></div><figcaption><span class="demo-tag">הדגמה</span>בית קפה בדוי.</figcaption></figure>
-</div></section>
-
-<section class="one"><div class="wrap">
- <h2>צפו בכל מסך.</h2>
- <p class="sub">או קחו שליטה.</p>
- <figure class="wide"><div class="screen"><picture><source media="(max-width:860px)" srcset="../home/watch-m.webp" width="464" height="290"><img src="../home/watch.webp" width="1500" height="846" loading="lazy" alt="אפליקציית Mac שמציגה זה לצד זה את הדפדפן, הטרמינל והצ&#x27;אט של סוכן, עם כפתור Take over."></picture></div><figcaption><span class="demo-tag">הדגמה</span>פרויקט תוכנה בדוי.</figcaption></figure>
-</div></section>
-
-<section class="one film" id="demo"><div class="wrap">
+<section class="film" id="demo"><div class="wrap">
  <h2>ראו את זה עובד.</h2>
  <p class="sub">בית קפה בדוי. ללא קול.</p>
  <figure class="wide"><video controls muted playsinline preload="none" poster="../home/demo-poster.jpg" width="1280" height="720"><source src="../home/demo.mp4" type="video/mp4"></video><figcaption><span class="demo-tag">הדגמה</span>ההדגמה המובנית.</figcaption></figure>
 </div></section>
 
-<section class="one"><div class="wrap">
+<section class="proof"><div class="wrap">
  <h2>אנחנו עובדים עם זה.</h2>
- <p class="sub">ארבעה עסקים של היוצר עצמו.</p>
- <a class="btn" href="../proof/">לתוצאות</a>
-</div></section>
-
-<section class="one call" id="call"><div class="wrap">
- <h2>קובעים. רואים. מתקינים.</h2>
- <p class="sub">הדגמה חיה ב-Google Meet, ואחריה התקנה.</p>
- <a class="btn" href="../book/">קביעת הדגמה</a>
-</div></section>
-
-<section class="one"><div class="wrap">
- <h2>המחשב שלכם.</h2>
- <p class="sub">אין ענן של <bdi>Shaliach</bdi> ששומר את השיחות או הקבצים שלכם.</p>
-</div></section>
-
-<section class="one price" id="price"><div class="wrap">
- <h2 class="figure">החל מ-$5,000</h2>
- <p class="sub">הקמה, בהתקנה שלנו.</p>
- <p class="sub">לשימוש עסקי אנחנו יכולים להגדיר אותו על חשבון API משלכם ב-Anthropic.</p>
- <a class="btn" href="../book/">קביעת הדגמה</a>
-</div></section>
-
-<section class="one jobs" id="jobs"><div class="wrap">
- <h2>בחרו את המשימות.</h2>
- <p class="sub">סמנו מה הייתם מעבירים.</p>
- <ul class="picks">
-  <li><label><input type="checkbox"><h3>מעקב אחרי לידים</h3></label></li>
-  <li><label><input type="checkbox"><h3>מענה לביקורות</h3></label></li>
-  <li><label><input type="checkbox"><h3>הפוסטים של השבוע</h3></label></li>
-  <li><label><input type="checkbox"><h3>תיקונים באתר</h3></label></li>
-  <li><label><input type="checkbox"><h3>תדריך בוקר</h3></label></li>
+ <p class="sub">ארבעה עסקים של היוצר עצמו, מאז 6 בספטמבר 2026.</p>
+ <ul class="biz" role="list">
+   <li>אפליקציית וידאו</li>
+   <li>הצעת וידאו לווילות נופש</li>
+   <li>ערוצי מוזיקה</li>
+   <li>ערוצי קליפים</li>
  </ul>
- <div class="tally" id="tally" hidden data-one="נבחרה משימה אחת. הדביקו את הרשימה בטופס הקביעה." data-many="נבחרו {n} משימות. הדביקו את הרשימה בטופס הקביעה." data-copy="העתקת הרשימה" data-copied="הועתק" data-intro="משימות שאני רוצה לדבר עליהן:"><p aria-live="polite" id="count"></p><button type="button" class="linkbtn" id="copy">העתקת הרשימה</button></div>
+ <p class="note">אלה לא לקוחות. <a href="../proof/">לתוצאות</a></p>
+</div></section>
+
+<section class="price" id="price"><div class="wrap">
+ <div><h2 class="figure">החל מ-$5,000</h2>
+ <a class="btn" href="../book/">קביעת הדגמה</a></div>
+ <ul role="list">
+   <li>הקמה, בהתקנה שלנו, על ה-Mac או השרת שלכם.</li>
+   <li>את ההיקף המדויק מתמחרים בשיחה.</li>
+   <li>השימוש ב-Claude בנפרד, בחיוב של Anthropic.</li>
+   <li>לשימוש עסקי אנחנו יכולים להגדיר אותו על חשבון API משלכם ב-Anthropic.</li>
+ </ul>
 </div></section>
 
 <section class="more"><div class="wrap">
@@ -256,7 +263,7 @@
  <details><summary>של Anthropic?</summary><p>לא. זה פרויקט עצמאי שמריץ את <bdi>Claude Code</bdi>.</p></details>
 </div></section>
 
-<section class="one close" id="close"><div class="wrap">
+<section class="close" id="close"><div class="wrap">
  <h2>הביאו משימה אחת שאתם דוחים שוב ושוב.</h2>
  <a class="btn" href="../book/">קביעת הדגמה</a>
 </div></section>

@@ -31,9 +31,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Schibsted+Grotesk:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="home/c.css">
 <link rel="stylesheet" href="home/home.css">
 <script src="stats.js" defer></script>
-<script src="home/home.js" defer></script>
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -166,82 +166,89 @@
 </div></header>
 
 <main id="top">
-<section class="one hero"><div class="wrap">
- <h1>The jobs that slip when you're busy.</h1>
- <p class="sub">An AI team on your own machine does them. You set what it asks first.</p>
- <div id="heroCta"><a class="btn" href="book/">Book a demo</a></div>
+<section class="hero"><div class="wrap">
+ <div class="intro">
+  <h1>The jobs that slip when you're busy.</h1>
+  <p class="sub">An AI team on your own machine does them. You set what it asks first.</p>
+  <div id="heroCta"><a class="btn" href="book/">Book a demo</a></div>
+  <ul class="chips" role="list">
+   <li><a href="#jobs">Lead follow-ups</a></li>
+   <li><a href="#jobs">Review replies</a></li>
+   <li><a href="#jobs">This week's posts</a></li>
+   <li><a href="#jobs">Website fixes</a></li>
+  </ul>
+ </div>
+ <figure class="phone"><div class="screen"><img src="home/approve.webp" width="480" height="940" fetchpriority="high" alt="Shaliach on iPhone: the owner asks for draft replies, and a card asks whether to send all 9 or read them first."></div><figcaption><span class="demo-tag">Demo</span>Made-up data.</figcaption></figure>
 </div></section>
 
-<section class="one"><div class="wrap">
- <h2>You decide what needs a yes.</h2>
- <figure class="tall"><div class="screen"><img src="home/approve.webp" width="480" height="940" loading="lazy" alt="Shaliach on iPhone: the owner asks for draft replies, and a card asks whether to send all 9 or read them first."></div><figcaption><span class="demo-tag">Demo</span>Made-up data.</figcaption></figure>
+<section class="jobs" id="jobs"><div class="wrap">
+ <h2>Jobs you can hand over</h2>
+ <p class="note">Examples. What fits depends on your tools and access; we check on the call.</p>
+ <ul class="cards" role="list">
+   <li><h3>Leads wait</h3><p>Ask for follow-ups, drafted for you to check.</p></li>
+   <li><h3>Reviews sit</h3><p>A reply in your voice, for you to approve.</p></li>
+   <li><h3>Posts slip</h3><p>A week of posts, on a schedule.</p></li>
+   <li><h3>Site fixes wait</h3><p>Ask for the change. The agent works in its own browser and terminal.</p></li>
+ </ul>
 </div></section>
 
-<section class="one"><div class="wrap">
- <h2>Say what you want.</h2>
- <p class="sub">Message Atlas from your iPhone, Mac or browser.</p>
- <figure class="wide"><div class="screen"><picture><source media="(max-width:860px)" srcset="home/team-m.webp" width="616" height="445"><img src="home/team.webp" width="1464" height="1028" loading="lazy" alt="Mac app: a request for more customers this week, and Atlas briefing the Growth and Web agents."></picture></div><figcaption><span class="demo-tag">Demo</span>A made-up café.</figcaption></figure>
+<section class="approvals"><div class="wrap">
+ <div>
+  <h2>You decide what needs a yes.</h2>
+  <p class="sub">Publishing, paying and other risky steps ask first.</p>
+  <dl class="choices">
+   <div><dt>Allow once<span class="sep">: </span></dt><dd>just this time.</dd></div>
+   <div><dt>Always allow<span class="sep">: </span></dt><dd>a standing rule.</dd></div>
+   <div><dt>Deny<span class="sep">: </span></dt><dd>it doesn't run.</dd></div>
+  </dl>
+  <p class="note">Approvals are a safety step, not a sandbox.</p>
+ </div>
+ <figure class="phone"><div class="screen"><img src="home/attention.webp" width="520" height="709" loading="lazy" alt="iPhone Attention list: one agent needs a sign-in, another asks permission to publish, with Allow once, Always allow and Deny buttons."></div><figcaption><span class="demo-tag">Demo</span>Made-up data.</figcaption></figure>
 </div></section>
 
-<section class="one"><div class="wrap">
- <h2>Risky steps ask first, until you say Always.</h2>
- <p class="sub">Allow once, Always allow, or Deny.</p>
- <figure class="tall"><div class="screen"><img src="home/attention.webp" width="520" height="709" loading="lazy" alt="iPhone Attention list: one agent needs a sign-in, another asks permission to publish, with Allow once, Always allow and Deny buttons."></div><figcaption><span class="demo-tag">Demo</span>Made-up data.</figcaption></figure>
+<section class="team"><div class="wrap">
+ <div class="lead">
+  <h2>One message. A whole team.</h2>
+  <p class="sub">You text Atlas, your chief of staff. It hires and briefs the agents the job needs.</p>
+  <ul class="ticks" role="list">
+   <li>Message from iPhone, Mac or browser.</li>
+   <li>Agents message each other.</li>
+   <li>Watch any screen, or take over.</li>
+   <li>Correct it once; the team saves the lesson.</li>
+  </ul>
+ </div>
+ <figure><div class="screen"><picture><source media="(max-width:860px)" srcset="home/team-m.webp" width="616" height="445"><img src="home/team.webp" width="1464" height="1028" loading="lazy" alt="Mac app: a request for more customers this week, and Atlas briefing the Growth and Web agents."></picture></div><figcaption><span class="demo-tag">Demo</span>A made-up café.</figcaption></figure>
+ <figure><div class="screen"><picture><source media="(max-width:860px)" srcset="home/lesson-m.webp" width="600" height="210"><img src="home/lesson.webp" width="1464" height="968" loading="lazy" alt="Mac app: a reel and a PDF of this week's posts arrive in the chat. The owner replies 'Never post before 7am' and it is saved as a team lesson."></picture></div><figcaption><span class="demo-tag">Demo</span>A made-up café.</figcaption></figure>
+ <figure><div class="screen"><picture><source media="(max-width:860px)" srcset="home/watch-m.webp" width="464" height="290"><img src="home/watch.webp" width="1500" height="846" loading="lazy" alt="Mac app showing an agent's browser, terminal and chat side by side, with a Take over button."></picture></div><figcaption><span class="demo-tag">Demo</span>Made-up software project.</figcaption></figure>
 </div></section>
 
-<section class="one"><div class="wrap">
- <h2>The work comes back.</h2>
- <p class="sub">Files and screenshots, in one thread.</p>
- <figure class="wide"><div class="screen"><picture><source media="(max-width:860px)" srcset="home/lesson-m.webp" width="600" height="210"><img src="home/lesson.webp" width="1464" height="968" loading="lazy" alt="Mac app: a reel and a PDF of this week's posts arrive in the chat. The owner replies 'Never post before 7am' and it is saved as a team lesson."></picture></div><figcaption><span class="demo-tag">Demo</span>A made-up café.</figcaption></figure>
-</div></section>
-
-<section class="one"><div class="wrap">
- <h2>Watch any screen.</h2>
- <p class="sub">Or take over.</p>
- <figure class="wide"><div class="screen"><picture><source media="(max-width:860px)" srcset="home/watch-m.webp" width="464" height="290"><img src="home/watch.webp" width="1500" height="846" loading="lazy" alt="Mac app showing an agent's browser, terminal and chat side by side, with a Take over button."></picture></div><figcaption><span class="demo-tag">Demo</span>Made-up software project.</figcaption></figure>
-</div></section>
-
-<section class="one film" id="demo"><div class="wrap">
+<section class="film" id="demo"><div class="wrap">
  <h2>See it work.</h2>
  <p class="sub">A made-up café. No sound.</p>
  <figure class="wide"><video controls muted playsinline preload="none" poster="home/demo-poster.jpg" width="1280" height="720"><source src="home/demo.mp4" type="video/mp4"></video><figcaption><span class="demo-tag">Demo</span>Built-in demo.</figcaption></figure>
 </div></section>
 
-<section class="one"><div class="wrap">
+<section class="proof"><div class="wrap">
  <h2>We run on it.</h2>
- <p class="sub">Four of the maker's own businesses.</p>
- <a class="btn" href="proof/">See the receipts</a>
-</div></section>
-
-<section class="one call" id="call"><div class="wrap">
- <h2>Book. See it. We install.</h2>
- <p class="sub">A live demo on Google Meet, then installation.</p>
- <a class="btn" href="book/">Book a demo</a>
-</div></section>
-
-<section class="one"><div class="wrap">
- <h2>Your machine.</h2>
- <p class="sub">No Shaliach cloud holds your threads or files.</p>
-</div></section>
-
-<section class="one price" id="price"><div class="wrap">
- <h2 class="figure">From $5,000</h2>
- <p class="sub">Setup, installed for you.</p>
- <p class="sub">For business use we can set it up on your own Anthropic API account.</p>
- <a class="btn" href="book/">Book a demo</a>
-</div></section>
-
-<section class="one jobs" id="jobs"><div class="wrap">
- <h2>Pick your jobs.</h2>
- <p class="sub">Tick what you'd hand over.</p>
- <ul class="picks">
-  <li><label><input type="checkbox"><h3>Lead follow-ups</h3></label></li>
-  <li><label><input type="checkbox"><h3>Review replies</h3></label></li>
-  <li><label><input type="checkbox"><h3>This week's posts</h3></label></li>
-  <li><label><input type="checkbox"><h3>Website fixes</h3></label></li>
-  <li><label><input type="checkbox"><h3>Morning brief</h3></label></li>
+ <p class="sub">Four of the maker's own businesses, since 6 September 2026.</p>
+ <ul class="biz" role="list">
+   <li>Video app</li>
+   <li>Holiday-villa video offer</li>
+   <li>Music channels</li>
+   <li>Clip channels</li>
  </ul>
- <div class="tally" id="tally" hidden data-one="1 job picked. Paste the list into the booking form." data-many="{n} jobs picked. Paste the list into the booking form." data-copy="Copy my list" data-copied="Copied" data-intro="Jobs I want to talk about:"><p aria-live="polite" id="count"></p><button type="button" class="linkbtn" id="copy">Copy my list</button></div>
+ <p class="note">These are not customers. <a href="proof/">See the receipts</a></p>
+</div></section>
+
+<section class="price" id="price"><div class="wrap">
+ <div><h2 class="figure">From $5,000</h2>
+ <a class="btn" href="book/">Book a demo</a></div>
+ <ul role="list">
+   <li>Setup, installed for you, on your Mac or server.</li>
+   <li>We quote your exact scope on the call.</li>
+   <li>Claude usage is separate, billed by Anthropic.</li>
+   <li>For business use we can set it up on your own Anthropic API account.</li>
+ </ul>
 </div></section>
 
 <section class="more"><div class="wrap">
@@ -256,7 +263,7 @@
  <details><summary>From Anthropic?</summary><p>No. It is an independent project that runs Claude Code.</p></details>
 </div></section>
 
-<section class="one close" id="close"><div class="wrap">
+<section class="close" id="close"><div class="wrap">
  <h2>Bring one job you keep putting off.</h2>
  <a class="btn" href="book/">Book a demo</a>
 </div></section>
