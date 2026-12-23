@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Shaliach – AI agents that run your company</title>
-<meta name="description" content="Shaliach: a team of AI agents that runs your company's operations on your own computer. Text one agent from your phone; nothing goes out without your tap.">
+<meta name="description" content="Shaliach: a team of AI agents that runs your company's operations on your own computer. Text one agent from your phone; risky steps ask first.">
 <link rel="canonical" href="https://shaliach.me/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Shaliach">
@@ -162,11 +162,11 @@ a{color:var(--accent)}
    "featureList": [
     "A chief-of-staff agent (Atlas) that hires, briefs and runs a team of agents",
     "Each agent has its own browser and terminal; watch live and take over",
-    "Approvals on your phone before publishing, paying or logging in",
+    "Approvals on your phone before paying, publishing, opening accounts or messaging outsiders",
     "Mac control the agents use only while you allow it, stopped with one shortcut",
     "Team memory: correct one agent and the whole team remembers",
     "Mac app, iPhone app, web board and HTTP + SSE API",
-    "Installed by our team on your own Mac or server, under your own Claude plan"
+    "Installed by our team on your own Mac or server, under your own Claude account"
    ]
   },
   {
@@ -202,7 +202,7 @@ a{color:var(--accent)}
      "name": "Does it touch my Claude login? Is this within Anthropic's terms?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "For always-on or business use, use your own Anthropic API key, under Anthropic's commercial terms. Every agent is the unmodified claude CLI. You can also sign in with Claude's own claude auth login; the CLI keeps and refreshes its login, and Shaliach never stores your Claude token. Nothing is resold or pooled."
+      "text": "For business use we can set it up on your own Anthropic API account. Every agent is the unmodified claude CLI. You sign in with Claude's own claude auth login; the CLI keeps and refreshes its login, and Shaliach never stores your Claude token. Nothing is resold or pooled."
      }
     },
     {
@@ -210,7 +210,7 @@ a{color:var(--accent)}
      "name": "What will it cost me?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Shaliach is a paid product, for businesses only. Book a call for a quote. On top of that, the agents use your own Claude plan, exactly like Claude Code sessions you start yourself. Five agents working at once use it about five times as fast as one. Start with one or two agents and watch your usage on the first day. We have not published a \"typical cost\" because we have not measured one we trust."
+      "text": "Shaliach is a paid product, for businesses only. Book a call for a quote. On top of that, the agents use your own Claude account. For business use we can set it up on your own Anthropic API account. Five agents working at once use about five times as much as one. Start with one or two agents and watch your usage on the first day. We have not published a \"typical cost\" because we have not measured one we trust."
      }
     },
     {
@@ -218,7 +218,7 @@ a{color:var(--accent)}
      "name": "Which platforms work?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "We install it for you on one of these. Server: Ubuntu 24.04 or Debian 12 (x86_64 or arm64), or macOS. Mac app: macOS 14+, Apple silicon or Intel. iPhone app: yes. Any browser: the web board. Windows 10 or 11: yes. There is no Android app yet."
+      "text": "We install it for you on one of these. Server: Ubuntu 24.04 or Debian 12 (x86_64 or arm64), or macOS. Mac app: macOS 14+, Apple silicon or Intel. iPhone app: yes. Any browser: the web board. Windows 10 or 11: coming. There is no Android app yet."
      }
     },
     {
@@ -242,7 +242,7 @@ a{color:var(--accent)}
      "name": "Is it open source?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "No. Shaliach is a closed, paid product for businesses. We install it for you; you get the agents, the apps and support."
+      "text": "No. Shaliach is a paid product for businesses. We install it for you; you get the agents, the apps and support."
      }
     },
     {
@@ -258,7 +258,7 @@ a{color:var(--accent)}
      "name": "How is this different from OpenAI dots, Meta Muse or Grok Bot?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Those rent you an agent in their cloud, with no setup. Shaliach is a team of agents on hardware you own, on the Claude plan you already pay for. We install it and do the first setup with you. The trade-off is real: it runs on a machine you own and look after."
+      "text": "Those rent you an agent in their cloud, with no setup. Shaliach is a team of agents on hardware you own, on your own Claude account. We install it and do the first setup with you. The trade-off is real: it runs on a machine you own and look after."
      }
     },
     {
@@ -290,13 +290,13 @@ a{color:var(--accent)}
   <p class="he">שָׁלִיחַ &middot; shaliach &middot; n. one you send to act in your name</p>
   <h1>Shaliach<span class="h1sub">AI agents that run your company</span></h1>
   <p class="tag">Send one. A whole team goes.</p>
-  <p class="sub">Your own team of Claude Code agents, on your Mac or server. You text one, it hires the rest, and nothing goes out without your tap.</p>
+  <p class="sub">Your own team of Claude Code agents, on your Mac or server. You text one, it hires the rest, and risky steps ask first.</p>
   <p class="proof">Runs 4 real businesses today: <a href="/proof/">see the receipts</a>.</p>
 <!-- The hero reel: three real Mac/iPhone app captures from /proof/ (made-up demo data), muted, auto-advancing.
      Never the web board, never a recording of a real machine. -->
 <section class="reel" id="reel" aria-label="The Shaliach app on Mac and iPhone, in three screens">
   <div class="reel__stage">
-    <figure class="reel__f"><img src="proof/media/app-approve.jpg" width="480" height="940" fetchpriority="high" alt="An approval card in the Shaliach iPhone app asking before a batch of replies is sent, shown with demo data"><figcaption>One tap to approve anything that goes outside.</figcaption></figure>
+    <figure class="reel__f"><img src="proof/media/app-approve.jpg" width="480" height="940" fetchpriority="high" alt="An approval card in the Shaliach iPhone app asking before a batch of replies is sent, shown with demo data"><figcaption>Risky steps ask first: approve with one tap.</figcaption></figure>
     <figure class="reel__f"><img src="proof/media/app-lesson.jpg" width="480" height="984" loading="lazy" alt="A correction in the Shaliach iPhone app, saved as a team lesson that every agent follows, shown with demo data"><figcaption>Corrections become lessons every agent follows.</figcaption></figure>
     <figure class="reel__f"><img src="proof/media/app-mac-iphone.jpg" width="1200" height="825" loading="lazy" alt="The Shaliach app on a Mac and an iPhone: Atlas, the chief of staff, and the team, shown with demo data"><figcaption>The app on Mac and iPhone.</figcaption></figure>
   </div>
@@ -307,7 +307,7 @@ a{color:var(--accent)}
     <p class="get__h">Shaliach for Business</p>
     <p>A paid product, sold to businesses only. We install it on your Mac or server and do the first setup with you. Setup from $5,000, installed for you; we quote your exact scope on the call.</p>
     <div class="cta"><a class="btn" href="/book/">Book a call</a></div>
-    <p class="get__n">Windows too: <a href="windows/">Shaliach for Windows</a> &middot; <a href="videos.html">Videos</a></p>
+    <p class="get__n"><a href="videos.html">Videos</a></p>
   </div>
 </header>
 
@@ -323,7 +323,7 @@ a{color:var(--accent)}
     <li><svg class="face" style="--d:4.2s" viewBox="0 0 100 100" role="img" aria-label="Atlas, the chief of staff: a sun-yellow rounded square with two dot eyes"><defs><linearGradient id="gatlas-s1" x1="0" y1="0" x2="0" y2="100" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fbd358"/><stop offset=".5" stop-color="#fac729"/><stop offset="1" stop-color="#d7ab23"/></linearGradient></defs><rect width="100" height="100" rx="42" fill="url(#gatlas-s1)"/><ellipse cx="36" cy="22" rx="22" ry="11" fill="#fff" opacity=".16" transform="rotate(-24 36 22)"/><g class="eyes"><rect x="29.5" y="37.2" width="12.5" height="20" rx="6.25" fill="#141221"/><circle cx="38.0" cy="42.2" r="2.3" fill="#fff" opacity=".9"/><rect x="63.5" y="37.2" width="12.5" height="20" rx="6.25" fill="#141221"/><circle cx="72.0" cy="42.2" r="2.3" fill="#fff" opacity=".9"/></g></svg><div><b>1. You text Atlas.</b><span>From the iPhone app, the Mac app or the web board. One line is enough: "Get me more customers this week."</span></div></li>
     <li><svg class="face" style="--d:5.9s" viewBox="0 0 100 100" role="img" aria-label="Growth: a lime-green cloud with two dot eyes"><defs><linearGradient id="ggrowth-s2" x1="0" y1="0" x2="0" y2="100" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#8ccf6c"/><stop offset=".5" stop-color="#6bc242"/><stop offset="1" stop-color="#5ca739"/></linearGradient></defs><g fill="url(#ggrowth-s2)"><rect y="40" width="100" height="56" rx="28"/><circle cx="30" cy="44" r="24"/><circle cx="57" cy="36" r="31"/><circle cx="79" cy="52" r="20"/></g><ellipse cx="36" cy="22" rx="22" ry="11" fill="#fff" opacity=".16" transform="rotate(-24 36 22)"/><g class="eyes"><rect x="25.4" y="50.4" width="12.5" height="20" rx="6.25" fill="#141221"/><circle cx="33.9" cy="55.4" r="2.3" fill="#fff" opacity=".9"/><rect x="68.4" y="50.4" width="12.5" height="20" rx="6.25" fill="#141221"/><circle cx="76.9" cy="55.4" r="2.3" fill="#fff" opacity=".9"/></g></svg><div><b>2. Atlas hires the team.</b><span>It picks the agents the job needs, briefs each one, and folds their chatter into one thread you can read.</span></div></li>
     <li><svg class="face" style="--d:1.6s" viewBox="0 0 100 100" role="img" aria-label="Web: a coral hexagon with two dot eyes"><defs><linearGradient id="gweb-s3" x1="0" y1="0" x2="0" y2="100" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fb8464"/><stop offset=".5" stop-color="#fa6138"/><stop offset="1" stop-color="#d75330"/></linearGradient></defs><polygon points="50.0,7.0 87.2,28.5 87.2,71.5 50.0,93.0 12.8,71.5 12.8,28.5" fill="url(#gweb-s3)" stroke="url(#gweb-s3)" stroke-width="14" stroke-linejoin="round"/><ellipse cx="36" cy="22" rx="22" ry="11" fill="#fff" opacity=".16" transform="rotate(-24 36 22)"/><g class="eyes"><rect x="28.5" y="37.2" width="12.5" height="20" rx="6.25" fill="#141221"/><circle cx="37.0" cy="42.2" r="2.3" fill="#fff" opacity=".9"/><rect x="53.5" y="37.2" width="12.5" height="20" rx="6.25" fill="#141221"/><circle cx="62.0" cy="42.2" r="2.3" fill="#fff" opacity=".9"/></g></svg><div><b>3. Each one gets its own computer.</b><span>A browser and a terminal per agent. Watch any screen live and take the wheel when you like.</span></div></li>
-    <li><svg class="face" style="--d:3.3s" viewBox="0 0 100 100" role="img" aria-label="Chaser: an orange teardrop with two dot eyes and a blush"><defs><linearGradient id="gchaser-s4" x1="0" y1="0" x2="0" y2="100" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffaf4c"/><stop offset=".5" stop-color="#ff991a"/><stop offset="1" stop-color="#db8416"/></linearGradient></defs><path d="M50 2C62 22 95 38 95 62C95 84 74 98 50 98C26 98 5 84 5 62C5 38 38 22 50 2Z" fill="url(#gchaser-s4)"/><ellipse cx="36" cy="22" rx="22" ry="11" fill="#fff" opacity=".16" transform="rotate(-24 36 22)"/><rect x="15.0" y="73.5" width="16" height="9" rx="4.5" fill="#ff7380" opacity=".55"/><rect x="69.0" y="73.5" width="16" height="9" rx="4.5" fill="#ff7380" opacity=".55"/><g class="eyes"><rect x="23.6" y="52.4" width="12.5" height="20" rx="6.25" fill="#141221"/><circle cx="32.1" cy="57.4" r="2.3" fill="#fff" opacity=".9"/><rect x="57.6" y="52.4" width="12.5" height="20" rx="6.25" fill="#141221"/><circle cx="66.1" cy="57.4" r="2.3" fill="#fff" opacity=".9"/></g></svg><div><b>4. Anything risky waits for your tap.</b><span>Publishing, paying, logging in: Allow once, Always, or Not today, from your phone.</span></div></li>
+    <li><svg class="face" style="--d:3.3s" viewBox="0 0 100 100" role="img" aria-label="Chaser: an orange teardrop with two dot eyes and a blush"><defs><linearGradient id="gchaser-s4" x1="0" y1="0" x2="0" y2="100" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffaf4c"/><stop offset=".5" stop-color="#ff991a"/><stop offset="1" stop-color="#db8416"/></linearGradient></defs><path d="M50 2C62 22 95 38 95 62C95 84 74 98 50 98C26 98 5 84 5 62C5 38 38 22 50 2Z" fill="url(#gchaser-s4)"/><ellipse cx="36" cy="22" rx="22" ry="11" fill="#fff" opacity=".16" transform="rotate(-24 36 22)"/><rect x="15.0" y="73.5" width="16" height="9" rx="4.5" fill="#ff7380" opacity=".55"/><rect x="69.0" y="73.5" width="16" height="9" rx="4.5" fill="#ff7380" opacity=".55"/><g class="eyes"><rect x="23.6" y="52.4" width="12.5" height="20" rx="6.25" fill="#141221"/><circle cx="32.1" cy="57.4" r="2.3" fill="#fff" opacity=".9"/><rect x="57.6" y="52.4" width="12.5" height="20" rx="6.25" fill="#141221"/><circle cx="66.1" cy="57.4" r="2.3" fill="#fff" opacity=".9"/></g></svg><div><b>4. Risky steps ask first.</b><span>Paying, publishing, new accounts: Allow once, Always, or Not today, from your phone.</span></div></li>
   </ol>
 </section>
 
@@ -336,8 +336,8 @@ a{color:var(--accent)}
 <section id="team">
   <h2>Meet the team</h2>
   <div class="cast">
-    <div class="card"><svg class="face" style="--d:5.0s" viewBox="0 0 100 100" role="img" aria-label="Atlas, the chief of staff: a sun-yellow rounded square with two dot eyes"><defs><linearGradient id="gatlas-c1" x1="0" y1="0" x2="0" y2="100" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fbd358"/><stop offset=".5" stop-color="#fac729"/><stop offset="1" stop-color="#d7ab23"/></linearGradient></defs><rect width="100" height="100" rx="42" fill="url(#gatlas-c1)"/><ellipse cx="36" cy="22" rx="22" ry="11" fill="#fff" opacity=".16" transform="rotate(-24 36 22)"/><g class="eyes"><rect x="29.5" y="37.2" width="12.5" height="20" rx="6.25" fill="#141221"/><circle cx="38.0" cy="42.2" r="2.3" fill="#fff" opacity=".9"/><rect x="63.5" y="37.2" width="12.5" height="20" rx="6.25" fill="#141221"/><circle cx="72.0" cy="42.2" r="2.3" fill="#fff" opacity=".9"/></g></svg><div><span class="role">CHIEF OF STAFF</span><h3>Atlas</h3><p>Hires, briefs and turns forty messages into one you can read. Will still ask before anything leaves the building. Yes, even that.</p></div></div>
-    <div class="card"><svg class="face" style="--d:0.7s" viewBox="0 0 100 100" role="img" aria-label="Web: a coral hexagon with two dot eyes"><defs><linearGradient id="gweb-c2" x1="0" y1="0" x2="0" y2="100" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fb8464"/><stop offset=".5" stop-color="#fa6138"/><stop offset="1" stop-color="#d75330"/></linearGradient></defs><polygon points="50.0,7.0 87.2,28.5 87.2,71.5 50.0,93.0 12.8,71.5 12.8,28.5" fill="url(#gweb-c2)" stroke="url(#gweb-c2)" stroke-width="14" stroke-linejoin="round"/><ellipse cx="36" cy="22" rx="22" ry="11" fill="#fff" opacity=".16" transform="rotate(-24 36 22)"/><g class="eyes"><rect x="28.5" y="37.2" width="12.5" height="20" rx="6.25" fill="#141221"/><circle cx="37.0" cy="42.2" r="2.3" fill="#fff" opacity=".9"/><rect x="53.5" y="37.2" width="12.5" height="20" rx="6.25" fill="#141221"/><circle cx="62.0" cy="42.2" r="2.3" fill="#fff" opacity=".9"/></g></svg><div><span class="role">BUILDS YOUR PAGES</span><h3>Web</h3><p>Writes the post in its own browser, shows you the preview, then waits for your tap like it's holding a door.</p></div></div>
+    <div class="card"><svg class="face" style="--d:5.0s" viewBox="0 0 100 100" role="img" aria-label="Atlas, the chief of staff: a sun-yellow rounded square with two dot eyes"><defs><linearGradient id="gatlas-c1" x1="0" y1="0" x2="0" y2="100" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fbd358"/><stop offset=".5" stop-color="#fac729"/><stop offset="1" stop-color="#d7ab23"/></linearGradient></defs><rect width="100" height="100" rx="42" fill="url(#gatlas-c1)"/><ellipse cx="36" cy="22" rx="22" ry="11" fill="#fff" opacity=".16" transform="rotate(-24 36 22)"/><g class="eyes"><rect x="29.5" y="37.2" width="12.5" height="20" rx="6.25" fill="#141221"/><circle cx="38.0" cy="42.2" r="2.3" fill="#fff" opacity=".9"/><rect x="63.5" y="37.2" width="12.5" height="20" rx="6.25" fill="#141221"/><circle cx="72.0" cy="42.2" r="2.3" fill="#fff" opacity=".9"/></g></svg><div><span class="role">CHIEF OF STAFF</span><h3>Atlas</h3><p>Hires, briefs and turns forty messages into one you can read. Will still ask before a risky step leaves the building. Yes, even that.</p></div></div>
+    <div class="card"><svg class="face" style="--d:0.7s" viewBox="0 0 100 100" role="img" aria-label="Web: a coral hexagon with two dot eyes"><defs><linearGradient id="gweb-c2" x1="0" y1="0" x2="0" y2="100" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fb8464"/><stop offset=".5" stop-color="#fa6138"/><stop offset="1" stop-color="#d75330"/></linearGradient></defs><polygon points="50.0,7.0 87.2,28.5 87.2,71.5 50.0,93.0 12.8,71.5 12.8,28.5" fill="url(#gweb-c2)" stroke="url(#gweb-c2)" stroke-width="14" stroke-linejoin="round"/><ellipse cx="36" cy="22" rx="22" ry="11" fill="#fff" opacity=".16" transform="rotate(-24 36 22)"/><g class="eyes"><rect x="28.5" y="37.2" width="12.5" height="20" rx="6.25" fill="#141221"/><circle cx="37.0" cy="42.2" r="2.3" fill="#fff" opacity=".9"/><rect x="53.5" y="37.2" width="12.5" height="20" rx="6.25" fill="#141221"/><circle cx="62.0" cy="42.2" r="2.3" fill="#fff" opacity=".9"/></g></svg><div><span class="role">BUILDS YOUR PAGES</span><h3>Web</h3><p>Writes the post in its own browser, shows you the preview, then asks first, like it's holding a door.</p></div></div>
     <div class="card"><svg class="face" style="--d:2.4s" viewBox="0 0 100 100" role="img" aria-label="Social: a blue rounded triangle with two dot eyes"><defs><linearGradient id="gsocial-c3" x1="0" y1="0" x2="0" y2="100" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#60a0fb"/><stop offset=".5" stop-color="#3385fa"/><stop offset="1" stop-color="#2c72d7"/></linearGradient></defs><polygon points="50,12 89,86 11,86" fill="url(#gsocial-c3)" stroke="url(#gsocial-c3)" stroke-width="18" stroke-linejoin="round"/><ellipse cx="36" cy="22" rx="22" ry="11" fill="#fff" opacity=".16" transform="rotate(-24 36 22)"/><g class="eyes"><rect x="22.2" y="54.0" width="12.5" height="20" rx="6.25" fill="#141221"/><circle cx="30.8" cy="59.0" r="2.3" fill="#fff" opacity=".9"/><rect x="65.2" y="54.0" width="12.5" height="20" rx="6.25" fill="#141221"/><circle cx="73.8" cy="59.0" r="2.3" fill="#fff" opacity=".9"/></g></svg><div><span class="role">DRAFTS THE POSTS</span><h3>Social</h3><p>You said "never post before 7am" once. Social wrote it down. So did everyone else.</p></div></div>
     <div class="card"><svg class="face" style="--d:4.1s" viewBox="0 0 100 100" role="img" aria-label="Growth: a lime-green cloud with two dot eyes"><defs><linearGradient id="ggrowth-c4" x1="0" y1="0" x2="0" y2="100" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#8ccf6c"/><stop offset=".5" stop-color="#6bc242"/><stop offset="1" stop-color="#5ca739"/></linearGradient></defs><g fill="url(#ggrowth-c4)"><rect y="40" width="100" height="56" rx="28"/><circle cx="30" cy="44" r="24"/><circle cx="57" cy="36" r="31"/><circle cx="79" cy="52" r="20"/></g><ellipse cx="36" cy="22" rx="22" ry="11" fill="#fff" opacity=".16" transform="rotate(-24 36 22)"/><g class="eyes"><rect x="25.4" y="50.4" width="12.5" height="20" rx="6.25" fill="#141221"/><circle cx="33.9" cy="55.4" r="2.3" fill="#fff" opacity=".9"/><rect x="68.4" y="50.4" width="12.5" height="20" rx="6.25" fill="#141221"/><circle cx="76.9" cy="55.4" r="2.3" fill="#fff" opacity=".9"/></g></svg><div><span class="role">FINDS THE CUSTOMERS</span><h3>Growth</h3><p>Found 20 offices near the caf&eacute; that order lunch. Drafted 20 emails. Sent none until you said so.</p></div></div>
     <div class="card"><svg class="face" style="--d:5.8s" viewBox="0 0 100 100" role="img" aria-label="Chaser: an orange teardrop with two dot eyes and a blush"><defs><linearGradient id="gchaser-c5" x1="0" y1="0" x2="0" y2="100" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffaf4c"/><stop offset=".5" stop-color="#ff991a"/><stop offset="1" stop-color="#db8416"/></linearGradient></defs><path d="M50 2C62 22 95 38 95 62C95 84 74 98 50 98C26 98 5 84 5 62C5 38 38 22 50 2Z" fill="url(#gchaser-c5)"/><ellipse cx="36" cy="22" rx="22" ry="11" fill="#fff" opacity=".16" transform="rotate(-24 36 22)"/><rect x="15.0" y="73.5" width="16" height="9" rx="4.5" fill="#ff7380" opacity=".55"/><rect x="69.0" y="73.5" width="16" height="9" rx="4.5" fill="#ff7380" opacity=".55"/><g class="eyes"><rect x="23.6" y="52.4" width="12.5" height="20" rx="6.25" fill="#141221"/><circle cx="32.1" cy="57.4" r="2.3" fill="#fff" opacity=".9"/><rect x="57.6" y="52.4" width="12.5" height="20" rx="6.25" fill="#141221"/><circle cx="66.1" cy="57.4" r="2.3" fill="#fff" opacity=".9"/></g></svg><div><span class="role">CHASES THE RECEIPTS</span><h3>Chaser</h3><p>Polite on the first reminder. Still polite on the fifth. Frankly, more patient than you.</p></div></div>
@@ -350,10 +350,10 @@ a{color:var(--accent)}
   <div class="grid">
     <div class="card"><h3>You text one. It hires the rest.</h3><p>Atlas, your chief of staff, hires the agents the job needs, briefs each one and folds their back-and-forth into one thread you can actually read.</p></div>
     <div class="card"><h3>Their own computers, not yours.</h3><p>Every agent gets its own browser and terminal. Watch any screen live, and take the wheel whenever you like.</p></div>
-    <div class="card"><h3>Nothing goes out without your nod.</h3><p>Publishing, paying, logging in: it stops and asks on your phone. Allow once, always, or not today.</p></div>
+    <div class="card"><h3>Risky steps ask first.</h3><p>Paying, publishing, new accounts, messages to outsiders: it asks on your phone first. Routine risky steps go to your chief of staff.</p></div>
     <div class="card"><h3>Tell them once.</h3><p>Correct one agent and the whole team writes it down. "Never post before 7am" stays never.</p></div>
     <div class="card"><h3>They come back with the goods.</h3><p>Videos, PDFs and screenshots land in the chat, not in a folder you will never open again.</p></div>
-    <div class="card"><h3>On your turf.</h3><p>Your Mac or your own server, your Claude plan. Shaliach never stores your Claude token.</p></div>
+    <div class="card"><h3>On your turf.</h3><p>Your Mac or your own server, your own Claude account.</p></div>
   </div>
 </section>
 
@@ -362,7 +362,7 @@ a{color:var(--accent)}
   <ul class="nots">
     <li><b>Not a chatbot with opinions.</b> It doesn't tell you what you could do. It opens a browser and does it.</li>
     <li><b>Not someone else's cloud.</b> It runs on a machine you own, under your own Claude account.</li>
-    <li><b>Not unsupervised.</b> Anything risky waits for your tap, from the Mac app or the iPhone app.</li>
+    <li><b>Not unsupervised.</b> Risky steps ask first, in the Mac app or the iPhone app.</li>
     <li><b>Not a black box.</b> Watch any agent's screen live, and read what the whole team did in one thread.</li>
   </ul>
 </section>
@@ -373,14 +373,14 @@ a{color:var(--accent)}
   <details class="qa"><summary><h3>What is Shaliach?</h3></summary><p>Shaliach is a team of always-on Claude Code agents that runs on your own Mac or server. You text one agent, Atlas, the chief of staff; Atlas hires the agents the job needs, gives each one its own browser and terminal, and asks you on your phone before anything risky happens. There is a Mac app, an iPhone app and a web board.</p></details>
   <details class="qa"><summary><h3>Can I run Claude Code agents from my phone?</h3></summary><p>Yes. You chat with Atlas and the team from the iPhone app (or the web board in any browser), approve risky steps with one tap, and watch any agent's screen live. There is no Android app yet.</p></details>
   <details class="qa"><summary><h3>Where do my messages, code and files go?</h3></summary><p>To your machine and nowhere else we run. Shaliach has no cloud of its own. Threads, files and agent workspaces live on the server or Mac we install it on. The agents talk to Anthropic the same way Claude Code always does, under your account. Voice calls are optional and go to OpenAI only if you add your own API key.</p></details>
-  <details class="qa"><summary><h3>Does it touch my Claude login? Is this within Anthropic's terms?</h3></summary><p>For always-on or business use, use your own Anthropic API key, under Anthropic's commercial terms. Every agent is the unmodified <code>claude</code> CLI. You can also sign in with Claude's own <code>claude auth login</code>; the CLI keeps and refreshes its login, and Shaliach never stores your Claude token. Nothing is resold or pooled.</p></details>
-  <details class="qa"><summary><h3>What will it cost me?</h3></summary><p>Shaliach is a paid product, for businesses only. Book a call for a quote. On top of that, the agents use your own Claude plan, exactly like Claude Code sessions you start yourself. Five agents working at once use it about five times as fast as one. Start with one or two agents and watch your usage on the first day. We have not published a "typical cost" because we have not measured one we trust.</p></details>
-  <details class="qa"><summary><h3>Which platforms work?</h3></summary><p>We install it for you on one of these. Server: Ubuntu 24.04 or Debian 12 (x86_64 or arm64), or macOS. Mac app: macOS 14+, Apple silicon or Intel. iPhone app: yes. Any browser: the web board. <a href="windows/">Windows 10 or 11</a>: yes. There is no Android app yet.</p></details>
+  <details class="qa"><summary><h3>Does it touch my Claude login? Is this within Anthropic's terms?</h3></summary><p>For business use we can set it up on your own Anthropic API account. Every agent is the unmodified <code>claude</code> CLI. You sign in with Claude's own <code>claude auth login</code>; the CLI keeps and refreshes its login, and Shaliach never stores your Claude token. Nothing is resold or pooled.</p></details>
+  <details class="qa"><summary><h3>What will it cost me?</h3></summary><p>Shaliach is a paid product, for businesses only. Book a call for a quote. On top of that, the agents use your own Claude account. For business use we can set it up on your own Anthropic API account. Five agents working at once use about five times as much as one. Start with one or two agents and watch your usage on the first day. We have not published a "typical cost" because we have not measured one we trust.</p></details>
+  <details class="qa"><summary><h3>Which platforms work?</h3></summary><p>We install it for you on one of these. Server: Ubuntu 24.04 or Debian 12 (x86_64 or arm64), or macOS. Mac app: macOS 14+, Apple silicon or Intel. iPhone app: yes. Any browser: the web board. Windows 10 or 11: coming. There is no Android app yet.</p></details>
   <details class="qa"><summary><h3>What can the agents do on my machine?</h3></summary><p>Anything their Unix user can do. They run Claude Code in bypassPermissions mode so they do not stall on prompts. The approval cards (Allow once / Always / Deny) stop risky steps, but they are a convenience, not a sandbox. On a server with agent desktops on, the service user is in the <code>docker</code> group, which is root-equivalent. So use a VPS that does nothing else. The Mac bridge, which lets agents run jobs on your Mac, is off until you turn it on, logs every job, and can be stopped from the menu bar.</p></details>
   <details class="qa"><summary><h3>What is exposed to the internet, and how is it authenticated?</h3></summary><p>The deck binds <code>127.0.0.1</code> only. On a public server, Caddy passes only <code>/v1</code> and <code>/healthz</code> over HTTPS on 443, and <code>ufw</code> allows only SSH and 443. Every <code>/v1</code> call needs a bearer token, compared in constant time; with no token set, the API refuses everything. Each paired phone or Mac gets its own token, stored only as a hash and revocable. Wrong guesses are rate limited. Want nothing public at all? We can set it up behind an SSH tunnel or Tailscale. Secrets are plain files with <code>0600</code> permissions, not encrypted at rest.</p></details>
-  <details class="qa"><summary><h3>Is it open source?</h3></summary><p>No. Shaliach is a closed, paid product for businesses. We install it for you; you get the agents, the apps and support.</p></details>
+  <details class="qa"><summary><h3>Is it open source?</h3></summary><p>No. Shaliach is a paid product for businesses. We install it for you; you get the agents, the apps and support.</p></details>
   <details class="qa"><summary><h3>Did an AI write this?</h3></summary><p>A lot of the code, yes: most of it was written by Claude Code agents, many of them running inside Shaliach, with a human designing, reviewing and testing every change. If something here reads wrong, write to <a href="mailto:support@shaliach.me">support@shaliach.me</a> and it gets fixed.</p></details>
-  <details class="qa"><summary><h3>How is this different from OpenAI dots, Meta Muse or Grok Bot?</h3></summary><p>Those rent you an agent in their cloud, with no setup. Shaliach is a team of agents on hardware you own, on the Claude plan you already pay for. We install it and do the first setup with you. The trade-off is real: it runs on a machine you own and look after.</p></details>
+  <details class="qa"><summary><h3>How is this different from OpenAI dots, Meta Muse or Grok Bot?</h3></summary><p>Those rent you an agent in their cloud, with no setup. Shaliach is a team of agents on hardware you own, on your own Claude account. We install it and do the first setup with you. The trade-off is real: it runs on a machine you own and look after.</p></details>
   <details class="qa"><summary><h3>Is this affiliated with Anthropic?</h3></summary><p>No. It is an independent project that runs Claude Code. "Claude" and "Claude Code" are Anthropic's trademarks, used here only to describe compatibility.</p></details>
 </section>
 
