@@ -2,13 +2,271 @@
 <html lang="he" dir="rtl">
 <head>
 <meta charset="utf-8">
-<title>הבלוג עבר | שליח</title>
-<meta name="robots" content="noindex">
-<link rel="canonical" href="https://blog.shaliach.me/he/">
-<meta http-equiv="refresh" content="0; url=https://blog.shaliach.me/he/">
-<script>location.replace("https://blog.shaliach.me/he/" + location.hash)</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>סוכני AI לעסק קטן, בהתקנה מלאה | Shaliach</title>
+<meta name="description" content="מעקב לידים, ביקורות, פוסטים ותיקונים באתר: צוות AI על המחשב שלכם, ואתם קובעים אילו צעדים מסוכנים דורשים אישור. קבעו הדגמה.">
+<link rel="canonical" href="https://shaliach.me/he/">
+<link rel="alternate" hreflang="en" href="https://shaliach.me/">
+<link rel="alternate" hreflang="he" href="https://shaliach.me/he/">
+<link rel="alternate" hreflang="x-default" href="https://shaliach.me/">
+<link rel="alternate" type="text/plain" href="https://shaliach.me/llms.txt" title="llms.txt">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Shaliach">
+<meta property="og:locale" content="he_IL">
+<meta property="og:title" content="סוכני AI לעסק קטן, בהתקנה מלאה | Shaliach">
+<meta property="og:description" content="מעקב לידים, ביקורות, פוסטים ותיקונים באתר: צוות AI על המחשב שלכם, ואתם קובעים אילו צעדים מסוכנים דורשים אישור. קבעו הדגמה.">
+<meta property="og:url" content="https://shaliach.me/he/">
+<meta property="og:image" content="https://shaliach.me/media/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Shaliach: your AI emissaries, a whole team that works for you. A phone shows Atlas planning the week.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="סוכני AI לעסק קטן, בהתקנה מלאה | Shaliach">
+<meta name="twitter:description" content="מעקב לידים, ביקורות, פוסטים ותיקונים באתר: צוות AI על המחשב שלכם, ואתם קובעים אילו צעדים מסוכנים דורשים אישור. קבעו הדגמה.">
+<meta name="twitter:image" content="https://shaliach.me/media/og.jpg">
+<meta name="theme-color" content="#f3f5f1">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800&display=swap">
+<link rel="stylesheet" href="../home/home.css">
+<script src="../stats.js" defer></script>
+<script src="../home/home.js" defer></script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://shaliach.me/#org",
+   "name": "Shaliach",
+   "url": "https://shaliach.me/",
+   "logo": "https://shaliach.me/apple-touch-icon.png"
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://shaliach.me/#site",
+   "name": "Shaliach",
+   "url": "https://shaliach.me/",
+   "publisher": {
+    "@id": "https://shaliach.me/#org"
+   }
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://shaliach.me/#app",
+   "name": "Shaliach",
+   "description": "A team of always-on Claude Code agents on your own Mac or server. A chief-of-staff agent, Atlas, hires and briefs the team; each agent has its own browser and terminal; risky steps wait for your approval on your phone.",
+   "applicationCategory": "BusinessApplication",
+   "applicationSubCategory": "AI agents",
+   "operatingSystem": "macOS 14+, Ubuntu 24.04, Debian 12, iOS",
+   "url": "https://shaliach.me/",
+   "image": "https://shaliach.me/media/og.jpg",
+   "screenshot": "https://shaliach.me/proof/media/app-mac-iphone.jpg",
+   "offers": {
+    "@type": "Offer",
+    "description": "From $5,000. Setup, installed for you. Paid, for businesses only.",
+    "url": "https://shaliach.me/book/"
+   },
+   "publisher": {
+    "@id": "https://shaliach.me/#org"
+   },
+   "featureList": [
+    "A chief-of-staff agent (Atlas) that hires, briefs and runs a team of agents",
+    "Each agent has its own browser and terminal; watch live and take over",
+    "Approvals on your phone before paying, publishing, opening accounts or messaging outsiders",
+    "Mac control the agents use only while you allow it, stopped with one shortcut",
+    "Team memory: correct one agent and the whole team remembers",
+    "Mac app, iPhone app, web board and HTTP + SSE API",
+    "Installed by our team on your own Mac or server, under your own Claude account"
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://shaliach.me/he/#faq",
+   "inLanguage": "he",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "צריך ידע טכני?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "לא צריך שורת פקודה כדי לתדרך את הצוות: שולחים הודעה. את ההתקנה וההגדרה הראשונה אנחנו עושים איתכם."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "מה רץ איפה?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "שרת: Ubuntu 24.04 או Debian 12, או macOS. אפליקציות ל-Mac ול-iPhone ולוח בקרה בדפדפן. Windows ו-Android בדרך. אפליקציית ה-Mac דורשת macOS 14 ומעלה."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "פועל לבד?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "הוא עובד לבד ומבקש אישור לפני צעדים מסוכנים. אפשר לתת אישור קבוע לסוג של צעד, ולבטל אותו."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "מה בשיחה?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "אתם מספרים על המשימות, אנחנו מציגים הדגמה חיה ב-Google Meet ונותנים הצעת מחיר להקמה."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "והנתונים שלנו?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "האפליקציות לא שולחות אלינו כלום. הסוכנים כן שולחים את העבודה שלהם ל-Anthropic, כמו Claude Code. הם משתמשים בחשבון Claude שלכם."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "אישורים הם Sandbox?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "לא. הסוכנים יכולים לעשות כל מה שחשבון המשתמש שלהם יכול. האישורים הם שלב בטיחות. השתמשו בשרת ייעודי."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "אילו משימות?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "זה תלוי בכלים ובהרשאות שלכם. בודקים את זה בשיחה."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "של Anthropic?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "לא. זה פרויקט עצמאי שמריץ את Claude Code."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
 </head>
 <body>
-<p>הבלוג עבר ל<a href="https://blog.shaliach.me/he/">blog.shaliach.me/he</a>.</p>
+<header><div class="wrap">
+ <a class="logo" href="#top"><img src="../favicon.svg" alt=""><bdi>Shaliach</bdi></a>
+ <nav aria-label="ראשי"><a href="#jobs">המשימות</a><a href="../proof/">תוצאות</a><a href="#price">מחיר</a><a href="../videos.html">סרטונים</a><a href="../alternatives/">חלופות</a><a href="https://blog.shaliach.me/">בלוג</a></nav>
+ <a class="btn sm" href="../book/">קביעת הדגמה</a>
+</div></header>
+
+<main id="top">
+<section class="one hero"><div class="wrap">
+ <h1>המשימות שנופלות כשאתם עמוסים.</h1>
+ <p class="sub">צוות AI על המחשב שלכם עושה אותן. אתם קובעים מה דורש אישור.</p>
+ <div id="heroCta"><a class="btn" href="../book/">קביעת הדגמה</a></div>
+</div></section>
+
+<section class="one"><div class="wrap">
+ <h2>אתם מחליטים מה צריך „כן”.</h2>
+ <figure class="tall"><div class="screen"><img src="../home/approve.webp" width="480" height="940" loading="lazy" alt="Shaliach באייפון: בעל העסק מבקש טיוטות תשובה, וכרטיס שואל אם לשלוח את כל ה-9 או לקרוא קודם."></div><figcaption><span class="demo-tag">הדגמה</span>נתונים בדויים.</figcaption></figure>
+</div></section>
+
+<section class="one"><div class="wrap">
+ <h2>כתבו מה אתם רוצים.</h2>
+ <p class="sub">שולחים הודעה ל-<bdi>Atlas</bdi> מהאייפון, מהמק או מהדפדפן.</p>
+ <figure class="wide"><div class="screen"><picture><source media="(max-width:860px)" srcset="../home/team-m.webp" width="616" height="445"><img src="../home/team.webp" width="1464" height="1028" loading="lazy" alt="אפליקציית Mac: בקשה להביא יותר לקוחות השבוע, ו-Atlas מתדרך את סוכני השיווק והאתר."></picture></div><figcaption><span class="demo-tag">הדגמה</span>בית קפה בדוי.</figcaption></figure>
+</div></section>
+
+<section class="one"><div class="wrap">
+ <h2>צעדים מסוכנים מבקשים אישור קודם, עד שתגידו „תמיד”.</h2>
+ <p class="sub"><bdi>Allow once</bdi>, <bdi>Always allow</bdi> או <bdi>Deny</bdi>.</p>
+ <figure class="tall"><div class="screen"><img src="../home/attention.webp" width="520" height="709" loading="lazy" alt="רשימת הממתינים באייפון: סוכן אחד צריך התחברות, אחר מבקש אישור לפרסם, עם הכפתורים Allow once, Always allow ו-Deny."></div><figcaption><span class="demo-tag">הדגמה</span>נתונים בדויים.</figcaption></figure>
+</div></section>
+
+<section class="one"><div class="wrap">
+ <h2>העבודה חוזרת אליכם.</h2>
+ <p class="sub">קבצים וצילומי מסך, בשיחה אחת.</p>
+ <figure class="wide"><div class="screen"><picture><source media="(max-width:860px)" srcset="../home/lesson-m.webp" width="600" height="210"><img src="../home/lesson.webp" width="1464" height="968" loading="lazy" alt="אפליקציית Mac: סרטון Reel וקובץ PDF עם הפוסטים של השבוע מגיעים לצ&#x27;אט. בעל העסק עונה „לא לפרסם לפני 7 בבוקר”, וזה נשמר כלקח לצוות."></picture></div><figcaption><span class="demo-tag">הדגמה</span>בית קפה בדוי.</figcaption></figure>
+</div></section>
+
+<section class="one"><div class="wrap">
+ <h2>צפו בכל מסך.</h2>
+ <p class="sub">או קחו שליטה.</p>
+ <figure class="wide"><div class="screen"><picture><source media="(max-width:860px)" srcset="../home/watch-m.webp" width="464" height="290"><img src="../home/watch.webp" width="1500" height="846" loading="lazy" alt="אפליקציית Mac שמציגה זה לצד זה את הדפדפן, הטרמינל והצ&#x27;אט של סוכן, עם כפתור Take over."></picture></div><figcaption><span class="demo-tag">הדגמה</span>פרויקט תוכנה בדוי.</figcaption></figure>
+</div></section>
+
+<section class="one film" id="demo"><div class="wrap">
+ <h2>ראו את זה עובד.</h2>
+ <p class="sub">בית קפה בדוי. ללא קול.</p>
+ <figure class="wide"><video controls muted playsinline preload="none" poster="../home/demo-poster.jpg" width="1280" height="720"><source src="../home/demo.mp4" type="video/mp4"></video><figcaption><span class="demo-tag">הדגמה</span>ההדגמה המובנית.</figcaption></figure>
+</div></section>
+
+<section class="one"><div class="wrap">
+ <h2>אנחנו עובדים עם זה.</h2>
+ <p class="sub">ארבעה עסקים של היוצר עצמו.</p>
+ <a class="btn" href="../proof/">לתוצאות</a>
+</div></section>
+
+<section class="one call" id="call"><div class="wrap">
+ <h2>קובעים. רואים. מתקינים.</h2>
+ <p class="sub">הדגמה חיה ב-Google Meet, ואחריה התקנה.</p>
+ <a class="btn" href="../book/">קביעת הדגמה</a>
+</div></section>
+
+<section class="one"><div class="wrap">
+ <h2>המחשב שלכם.</h2>
+ <p class="sub">אין ענן של <bdi>Shaliach</bdi> ששומר את השיחות או הקבצים שלכם.</p>
+</div></section>
+
+<section class="one price" id="price"><div class="wrap">
+ <h2 class="figure">החל מ-$5,000</h2>
+ <p class="sub">הקמה, בהתקנה שלנו.</p>
+ <p class="sub">לשימוש עסקי אנחנו יכולים להגדיר אותו על חשבון API משלכם ב-Anthropic.</p>
+ <a class="btn" href="../book/">קביעת הדגמה</a>
+</div></section>
+
+<section class="one jobs" id="jobs"><div class="wrap">
+ <h2>בחרו את המשימות.</h2>
+ <p class="sub">סמנו מה הייתם מעבירים.</p>
+ <ul class="picks">
+  <li><label><input type="checkbox"><h3>מעקב אחרי לידים</h3></label></li>
+  <li><label><input type="checkbox"><h3>מענה לביקורות</h3></label></li>
+  <li><label><input type="checkbox"><h3>הפוסטים של השבוע</h3></label></li>
+  <li><label><input type="checkbox"><h3>תיקונים באתר</h3></label></li>
+  <li><label><input type="checkbox"><h3>תדריך בוקר</h3></label></li>
+ </ul>
+ <div class="tally" id="tally" hidden data-one="נבחרה משימה אחת. הדביקו את הרשימה בטופס הקביעה." data-many="נבחרו {n} משימות. הדביקו את הרשימה בטופס הקביעה." data-copy="העתקת הרשימה" data-copied="הועתק" data-intro="משימות שאני רוצה לדבר עליהן:"><p aria-live="polite" id="count"></p><button type="button" class="linkbtn" id="copy">העתקת הרשימה</button></div>
+</div></section>
+
+<section class="more"><div class="wrap">
+ <h2>שאלות</h2>
+ <details><summary>צריך ידע טכני?</summary><p>לא צריך שורת פקודה כדי לתדרך את הצוות: שולחים הודעה. את ההתקנה וההגדרה הראשונה אנחנו עושים איתכם.</p></details>
+ <details><summary>מה רץ איפה?</summary><p>שרת: Ubuntu 24.04 או Debian 12, או macOS. אפליקציות ל-Mac ול-iPhone ולוח בקרה בדפדפן. Windows ו-Android בדרך. אפליקציית ה-Mac דורשת macOS 14 ומעלה.</p></details>
+ <details><summary>פועל לבד?</summary><p>הוא עובד לבד ומבקש אישור לפני צעדים מסוכנים. אפשר לתת אישור קבוע לסוג של צעד, ולבטל אותו.</p></details>
+ <details><summary>מה בשיחה?</summary><p>אתם מספרים על המשימות, אנחנו מציגים הדגמה חיה ב-Google Meet ונותנים הצעת מחיר להקמה.</p></details>
+ <details><summary>והנתונים שלנו?</summary><p>האפליקציות לא שולחות אלינו כלום. הסוכנים כן שולחים את העבודה שלהם ל-Anthropic, כמו <bdi>Claude Code</bdi>. הם משתמשים בחשבון Claude שלכם.</p></details>
+ <details><summary>אישורים הם Sandbox?</summary><p>לא. הסוכנים יכולים לעשות כל מה שחשבון המשתמש שלהם יכול. האישורים הם שלב בטיחות. השתמשו בשרת ייעודי.</p></details>
+ <details><summary>אילו משימות?</summary><p>זה תלוי בכלים ובהרשאות שלכם. בודקים את זה בשיחה.</p></details>
+ <details><summary>של Anthropic?</summary><p>לא. זה פרויקט עצמאי שמריץ את <bdi>Claude Code</bdi>.</p></details>
+</div></section>
+
+<section class="one close" id="close"><div class="wrap">
+ <h2>הביאו משימה אחת שאתם דוחים שוב ושוב.</h2>
+ <a class="btn" href="../book/">קביעת הדגמה</a>
+</div></section>
+
+</main>
+
+<footer><div class="wrap">
+ <p><bdi>Shaliach</bdi> לעסקים · <a href="mailto:support@shaliach.me">support@shaliach.me</a> · <a href="../privacy/">פרטיות</a> · <a href="../proof/">תוצאות</a> · <a href="../videos.html">סרטונים</a> · <a href="../alternatives/">חלופות</a> · <a href="https://blog.shaliach.me/">בלוג</a></p>
+ <p>פרויקט עצמאי, ללא קשר ל-Anthropic וללא חסות או המלצה מצדה.</p>
+ <p>השוואה מול <a href="../vs/devin/"><bdi>Devin</bdi></a> · <a href="../vs/grok/"><bdi>Grok Bot</bdi></a> · <a href="../vs/meta-muse/"><bdi>Meta Muse</bdi></a> · <a href="../vs/openai-dots/"><bdi>OpenAI dots</bdi></a> · <a href="../vs/openclaw/"><bdi>OpenClaw</bdi></a> · <a href="../vs/opendots/"><bdi>OpenDots</bdi></a>. שמות המוצרים הם סימנים מסחריים של בעליהם ומשמשים להשוואה בלבד.</p>
+</div></footer>
 </body>
 </html>
