@@ -2,8 +2,8 @@
  *
  * Each page view bumps a few public counters on abacus (a public counter service,
  * no signup): views per day, views per page, and -- when the visitor arrived from
- * outside the site -- visits per day and which site sent them. bin/site-stats
- * reads them back.
+ * outside the site -- visits per day and which site sent them. A click on a
+ * link to the booking page bumps one more. bin/site-stats reads them back.
  *
  * GoatCounter (privacy-friendly, adds unique visitors and a dashboard):
  * paste the site code below, e.g. "shaliach" for https://shaliach.goatcounter.com.
@@ -52,18 +52,35 @@ var GOATCOUNTER = "";
     return keys;
   }
 
+  // A click towards a booked call: any link to /book/, and the calendar's own
+  // "open in a new tab" link on that page.
+  function clickKey(href, url) {
+    if (hostOf(url) !== HOST) return "";
+    var to;
+    try { to = new URL(href, url); } catch (e) { return ""; }
+    if (to.hostname === "calendar.google.com") return "click-book-calendar";
+    var host = to.hostname.replace(/^www\./, "");
+    return host === HOST && /^\/book(\/(index\.html)?)?$/.test(to.pathname) ? "click-book" : "";
+  }
+
   function hit(key) {
     try { fetch(COUNTER + key, { keepalive: true }).catch(function () {}); } catch (e) {}
   }
 
   if (typeof module !== "undefined" && module.exports) {
-    module.exports = { keysFor: keysFor };
+    module.exports = { keysFor: keysFor, clickKey: clickKey };
     return;
   }
 
   var day = new Date().toISOString().slice(0, 10);
   keysFor(location.href, document.referrer, day).forEach(hit);
   if (location.hostname !== HOST) return;
+
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest("a[href]");
+    var key = a && clickKey(a.getAttribute("href"), location.href);
+    if (key) hit(key);
+  });
 
   if (GOATCOUNTER) {
     var g = document.createElement("script");

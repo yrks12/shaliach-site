@@ -15,7 +15,7 @@ Key facts:
 - Mac control: agents can run jobs on, and drive the screen of, your Mac only while you allow it; one shortcut stops it.
 - Team memory: correct one agent and the lesson is saved for the whole team.
 - Cost: Shaliach is a paid product, for businesses only. Book a call for a quote. The agents also use your own Claude account. For business use we can set it up on your own Anthropic API account.
-- Platforms: server on Ubuntu 24.04 or Debian 12 (x86_64/arm64) or macOS; Mac app on macOS 14+ (Apple silicon or Intel); iPhone app; Windows 10/11: coming; no Android app yet.
+- Platforms: server on Ubuntu 24.04 or Debian 12 (x86_64/arm64) or macOS; Mac app on macOS 14+ (Apple silicon or Intel); iPhone app; Windows: set up with us (https://shaliach.me/book/). Android is coming.
 - Install: our team installs it for you. Book a call: support@shaliach.me (subject: Book a call).
 - Licence: Shaliach is a paid product for businesses.
 
@@ -27,7 +27,7 @@ Shaliach is a team of AI agents, each running the official Claude Code CLI, that
 
 ### Can I run Claude Code agents from my phone?
 
-Yes. You chat with Atlas and the team from the iPhone app (or the web board in any browser), approve risky steps with one tap, and watch any agent's screen live. There is no Android app yet.
+Yes. You chat with Atlas and the team from the iPhone app (or the web board in any browser), approve risky steps with one tap, and watch any agent's screen live. Android is coming.
 
 ### Where do my messages, code and files go?
 
@@ -43,7 +43,7 @@ Shaliach is a paid product, for businesses only. Book a call for a quote. On top
 
 ### Which platforms work?
 
-We install it for you on one of these. Server: Ubuntu 24.04 or Debian 12 (x86_64 or arm64), or macOS. Mac app: macOS 14+, Apple silicon or Intel. iPhone app: yes. Any browser: the web board. Windows 10 or 11: coming. There is no Android app yet.
+We install it for you on one of these. Server: Ubuntu 24.04 or Debian 12 (x86_64 or arm64), or macOS. Mac app: macOS 14+, Apple silicon or Intel. iPhone app: yes. Any browser: the web board. Windows: set up with us (https://shaliach.me/book/). Android is coming.
 
 ### What can the agents do on my machine?
 

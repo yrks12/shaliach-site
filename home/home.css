@@ -8,6 +8,8 @@ ul{list-style:none}
 .phone{justify-self:center;max-width:340px}
 .phone .screen{border-radius:30px;padding:8px}
 .phone .screen img{border-radius:22px}
+.hero .phone .screen{border-radius:calc(13.2% + 6px)/calc(6.05% + 7px)}
+.hero .phone .screen img{border-radius:13.2%/6.05%}
 
 .jobs{background:var(--white);border-block:2px solid var(--ink)}
 .jobs .note{margin-top:8px}
@@ -56,6 +58,8 @@ ul{list-style:none}
  .chips{gap:8px;margin-top:18px}
  .chips a{padding:4px 12px;font-size:.88rem}
  .phone{max-width:290px}
+ .hero .phone{display:flex;flex-direction:column}
+ .hero .phone figcaption{order:-1;margin:0 0 8px;text-align:center}
  .cards{grid-template-columns:1fr}
  .biz{grid-template-columns:1fr 1fr}
 }
