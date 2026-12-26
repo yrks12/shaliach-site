@@ -17,7 +17,7 @@ Key facts:
 - Cost: Shaliach is a paid product, for businesses only. Book a demo for a quote. The agents also use your own Claude account. For business use we can set it up on your own Anthropic API account.
 - Platforms: server on Ubuntu 24.04 or Debian 12 (x86_64/arm64) or macOS; Mac app on macOS 14+ (Apple silicon or Intel); iPhone app; Windows: set up with us (https://shaliach.me/book/). Android is coming.
 - Install: our team installs it for you. Book a demo: support@shaliach.me (subject: Book a demo).
-- Licence: Shaliach is a paid product for businesses.
+- Licence: proprietary, all rights reserved (YAIRTECH LTD). Shaliach is a paid product for businesses.
 
 ## Frequently asked questions
 
@@ -55,7 +55,7 @@ The deck binds 127.0.0.1 only. On a public server, Caddy passes only /v1 and /he
 
 ### Is it open source?
 
-No. Shaliach is a paid product for businesses. We install it for you; you get the agents, the apps and support.
+No. Shaliach is proprietary, all rights reserved: a paid product for businesses. We install it for you; you get the agents, the apps and support.
 
 ### Did an AI write this?
 
